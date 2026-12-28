@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_base">#0E0F12</color>
+    <color name="surface_glass">#1A1C20</color>
+    <color name="surface_glass_light">#24262B</color>
+    <color name="accent">#7C8CA8</color>
+    <color name="accent_on">#9FB3D6</color>
+    <color name="text_primary">#F2F3F5</color>
+    <color name="text_secondary">#9BA0AA</color>
+    <color name="danger">#C75C5C</color>
+    <color name="ok_green">#5FAE7A</color>
+    <color name="divider">#2A2C31</color>
+</resources>
